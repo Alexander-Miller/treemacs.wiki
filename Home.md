@@ -3,7 +3,7 @@
 A couple of general tips if you want to modify treemacs beyond its builtin configuration options.
 
  * If you want to get a feel for the codebase look to the functions `treemacs` and `treemacs--push-button`,
-   they're general entry points for a large part of treemacs' functionalty.
+   they're general entry points for a large part of treemacs' functionality.
  * Treemacs expects paths to be formatted the way f.el formats path - without the final slash. The only exception
    is the value of `default-directory` in the treemacs buffer so the correct directory is selected when creating
    files through treemacs.
